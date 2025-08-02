@@ -1,0 +1,40 @@
+name: "Users Data Contract"
+version: "1.0.0"
+description: "Contract for user data exported from the main application"
+owner: "data-team@company.com"
+
+columns:
+  - name: "user_id"
+    type: "integer"
+    required: true
+    description: "Unique identifier for each user"
+    
+  - name: "email"
+    type: "string"
+    required: true
+    description: "User's email address"
+    
+  - name: "first_name"
+    type: "string"
+    required: true
+    description: "User's first name"
+    
+  - name: "last_name"
+    type: "string"
+    required: true
+    description: "User's last name"
+    
+  - name: "age"
+    type: "integer"
+    required: false
+    description: "User's age in years"
+      
+  - name: "registration_date"
+    type: "datetime"
+    required: true
+    description: "When the user registered"
+    
+  - name: "is_active"
+    type: "boolean"
+    required: true
+    description: "Whether the user account is active"

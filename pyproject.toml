@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-contract-enforcer"
+version = "0.1.0"
+description = "A CLI tool for validating data contracts"
+requires-python = ">=3.9"
+dependencies = [
+    "typer[all]==0.9.0",
+    "pydantic==2.5.0",
+    "PyYAML==6.0.1",
+    "pandas==2.1.4",
+    "rich==13.7.0",
+]
+
+[project.scripts]
+data-contract-enforcer = "enforcer.main:app"

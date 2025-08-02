@@ -1,0 +1,6 @@
+user_id,email,first_name,last_name,age,registration_date,is_active
+1,john.doe@example.com,John,Doe,25,2023-01-15,true
+2,jane.smith@example.com,Jane,Smith,30,2023-02-20,true
+3,bob.wilson@example.com,Bob,Wilson,,2023-03-10,false
+4,alice.brown@example.com,Alice,Brown,28,2023-04-05,true
+5,charlie.davis@example.com,Charlie,Davis,35,2023-05-12,true
